@@ -50,31 +50,17 @@ A comment without context is often wrong. Before listing problems:
 
 ## Step 3 — What to look for
 
-Check every category below, even for small diffs.
+Cover each category below, in proportion to what the diff touches.
 
 ### Bugs and correctness
 
-- Logic errors, off-by-one errors, and incorrect operators.
-- Edge cases: empty input, null/undefined, negative numbers, Unicode, and very large values.
-- Race conditions, unprotected shared state, and async bugs such as missing `await` or unhandled promises.
-- Error handling: silent catches, swallowed errors, and exceptions not caught where they should be.
-- Resource leaks: files/sockets left open and subscriptions not cleaned up.
-
 ### Security
 
-- Injection: SQL, commands, XSS, path traversal, and SSRF.
-- Authentication/authorization: verify that the right user may perform the operation; do not trust the client.
-- Secrets in code, logs, or error messages.
-- Unsafe defaults such as unrestricted CORS, weak cryptography, or obsolete TLS versions.
-- External input used without appropriate validation.
+Check against the project's own security rules in `AGENTS.md` first (authorization, secrets in logs).
 
 ### Style and readability
 
-- Names that misrepresent what something does.
-- Functions or files with too many responsibilities.
-- Dead code, commented-out code, and unused imports.
-- Comments that repeat the code instead of explaining *why*.
-- Departures from project conventions.
+Departures from project conventions matter more than general style preferences.
 
 ### Documentation
 
@@ -85,10 +71,7 @@ Check every category below, even for small diffs.
 
 ### Performance and architecture
 
-- N+1 queries and unnecessary nested loops.
-- Unnecessary allocations in hot paths.
-- Abstractions that add no value, such as an interface with one implementation and no expected alternatives.
-- Tight coupling that makes future changes difficult.
+Flag abstractions that add no value, such as an interface with one implementation and no expected alternatives.
 
 ### Test coverage
 

@@ -64,7 +64,7 @@ background/rationale/prose that doesn't steer future work.
 If nothing drifted: **"The rules file is still accurate for these changes — no edits needed."**
 
 ## Rules
-- **Advisory.** Report the drift; only apply/piv-commit edits if the caller explicitly asks.
+- **Advisory.** Report the drift; apply or commit edits only if the caller explicitly asks.
 - **Rules file only** (`CLAUDE.md` / `AGENTS.md`). Not README, not docs.
 - **Lean by default.** When in doubt, suggest nothing.
-- **Run it before every merge** (or as part of `/code-review`) so your rules never drift behind the code.
+- **Run it before a merge** so the rules file does not drift behind the code; `/code-review` does not run it for you.

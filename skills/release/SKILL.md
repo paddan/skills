@@ -61,7 +61,7 @@ Följ projektets befintliga CHANGELOG-stil om en sådan finns — vissa använde
 
 ## Steg 6 — Kör tester
 
-Detektera testkommando och kör det:
+Använd testkommandot som `AGENTS.md` eller README anger. Finns inget, detektera det:
 
 | Projekttyp | Kommando |
 |------------|----------|

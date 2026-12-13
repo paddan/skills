@@ -26,7 +26,8 @@ Detect the test framework in this order:
 3. `package.json` with a `"test"` script: use `npm test`.
 4. `Cargo.toml`: use `cargo test`.
 5. `go.mod`: use `go test ./...`.
-6. If none applies, skip this step and tell the user.
+6. `build.gradle(.kts)`: use `./gradlew test`; `pom.xml`: use `./mvnw test`.
+7. If none applies, skip this step and tell the user.
 
 If tests **fail**:
 
